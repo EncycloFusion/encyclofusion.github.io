@@ -12,8 +12,8 @@ initial_release_build: null
 initial_release_date: null
 last_stable_build: null
 last_stable_date: null
-last_beta_build: "Build 0.92"
-last_beta_date: "10/2026"
+last_beta_build: "Build 0.95"
+last_beta_date: "12/2026"
 predecessor: "[The Games Factory](/games-factory/) or [The Games Factory 2](/games-factory-2/)"
 platforms:
   - html5
@@ -31,7 +31,7 @@ tool by [Clickteam] and an entry of the Click line of products that enables the 
 system of game creation through almost any browser with apps for mobile devices coming soon. FusionCR is
 based on the backbone of [Multimedia Fusion Express] and [The Games Factory], but modernized with new
 features and designed for HTML5. It is currently in a Closed Beta which can be accessed by subscribers to
-Clickteam's Patreon page.
+Clickteam's Patreon page. but as of 19th of December, 2026 it's now in Public Beta, subscribers will get access to Extra Features
 
 FusionCR is not meant to be a direct successor to [Clickteam Fusion 2.5], it is intended to be
 an entry level light development tool primarily for hobbyists, casual game developers, and educators,
